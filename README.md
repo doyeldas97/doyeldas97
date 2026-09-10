@@ -26,7 +26,7 @@ Scores healthcare AI SaaS accounts 0–100 across 7 configurable weighted signal
 
 ### 🏥 [Psychiatric Discharge Follow-Up Coordinator](https://github.com/doyel-das/psychiatric-discharge-workflow) · [Live demo →](https://bunkerhill-workflow.vercel.app)
 
-A 20-agent CareBricks workflow specification and prototype dashboard targeting HEDIS FUH compliance across inpatient psychiatric discharges. Stratifies patients by clinical and social risk, routes coordinator outreach with a mandatory human review gate, and tracks 7-day and 30-day follow-up rates against NCQA national benchmarks. Includes a Missed Escalation Audit that surfaces tier miscalibrations when patients readmit within 90 days.
+A 20-agent workflow specification and prototype dashboard targeting HEDIS FUH compliance across inpatient psychiatric discharges. Stratifies patients by clinical and social risk, routes coordinator outreach with a mandatory human review gate, and tracks 7-day and 30-day follow-up rates against NCQA national benchmarks. Includes a Missed Escalation Audit that surfaces tier miscalibrations when patients readmit within 90 days.
 
 ---
 
